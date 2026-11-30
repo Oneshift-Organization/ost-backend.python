@@ -4,7 +4,7 @@
 
 Fonte da tela **Dependências** quando a análise tem inventário: a visão por
 aplicação, a coluna "Aplicações" da visão por serviço e o painel **Planejar
-migração**. Plano e motivação: [`PLANO_ESCOPO_DE_MIGRACAO.md`](../../PLANO_ESCOPO_DE_MIGRACAO.md).
+migração**. Plano e motivação: [`PLANO_ESCOPO_DE_MIGRACAO.md`](../planos/PLANO_ESCOPO_DE_MIGRACAO.md).
 
 Só leitura: não grava, não chama LLM, não muda score, preço nem o contrato do
 agente. O inventário da análise é lido de novo e a topologia recalculada; o

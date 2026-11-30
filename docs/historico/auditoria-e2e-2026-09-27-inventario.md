@@ -1,6 +1,6 @@
 # Auditoria E2E — inventário, topologia e Terraform (27/09/2026)
 
-Etapa I9 do [`PLANO_INVENTARIO_API.md`](../PLANO_INVENTARIO_API.md). Os quatro
+Etapa I9 do [`PLANO_INVENTARIO_API.md`](../planos/PLANO_INVENTARIO_API.md). Os quatro
 pares de mocks (billing e inventário das mesmas contas) passaram pela **API
 HTTP** de ponta a ponta: upload do billing, upload do inventário, análise com
 `inventory_id`, geração de Terraform para as outras três nuvens e `terraform

@@ -4,7 +4,7 @@
 > hoje.
 >
 > **Estado (13/10/2026):** blocos A e B implementados, contrato em
-> [`docs/endpoints/service-couplings.md`](docs/endpoints/service-couplings.md).
+> [`docs/endpoints/service-couplings.md`](../endpoints/service-couplings.md).
 > A implementação mudou o desenho do A2 e corrigiu uma premissa da §2; ver §9 e §10. Decisão: **endpoint novo, só de leitura**, calculado do payload
 > determinístico já salvo. A lista `cross_cloud_equivalents` (tabela de preço
 > por destino) **não muda** nos blocos A e B. Só o bloco C, versionado, mexe no
@@ -65,7 +65,7 @@ leitura** a partir do payload salvo, ela corrige também as análises antigas.
 ## 4. Contrato
 
 Implementado no bloco A. A fonte de verdade é
-[`docs/endpoints/service-couplings.md`](docs/endpoints/service-couplings.md):
+[`docs/endpoints/service-couplings.md`](../endpoints/service-couplings.md):
 
 - `GET /v1/analyses/{job_id}/service-couplings` (payload salvo da análise) e
   `GET /v1/agent/submissions/{submission_id}/service-couplings` (snapshot do

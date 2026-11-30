@@ -7,7 +7,7 @@
 ## 1. Em uma linha
 
 A regra já está pronta e testada em
-[`app/domain/services/lock_in_efetivo.py`](app/domain/services/lock_in_efetivo.py).
+[`app/domain/services/lock_in_efetivo.py`](../../app/domain/services/lock_in_efetivo.py).
 Falta o score usá-la, numa política nova (`score-7rs-v5`) e numa autoridade nova
 (`agent-authority-v5`). **Nada do v4 é desfeito:** o fator dependências (10%) e a
 hipótese de adaptação pela classe (rehost 80, replatform 60, refactor 30) continuam

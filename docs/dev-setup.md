@@ -144,7 +144,7 @@ python - < scripts/recalcular_ciclo_de_vida.py     # no pod
 
 As regras (meia-vida, limiares, peso de cada fonte) estão nas tabelas
 `price_lifecycle_rules` e `price_source_weights`, criadas pela migração
-`c3d4e5f6a7b8`. Ver [`PLANO_CICLO_DE_VIDA_DO_PRECO.md`](../PLANO_CICLO_DE_VIDA_DO_PRECO.md).
+`c3d4e5f6a7b8`. Ver [`PLANO_CICLO_DE_VIDA_DO_PRECO.md`](planos/PLANO_CICLO_DE_VIDA_DO_PRECO.md).
 
 Sem isso a análise funciona, mas os equivalentes ficam com `confianca_preco:
 low` (catálogo seed). Com o sync de uma zona só, uma carga de outra zona é

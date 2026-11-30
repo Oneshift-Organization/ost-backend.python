@@ -5,7 +5,7 @@ determinístico e enviar a análise **apontando para ele**. O envio é corrigido
 contra exatamente o que o agente leu, nunca contra "a última análise" do
 relatório, e não toca nas análises feitas pela tela.
 
-> Plano, decisões e revisões: [`PLANO_SNAPSHOT_AGENTE.md`](../../PLANO_SNAPSHOT_AGENTE.md).
+> Plano, decisões e revisões: [`PLANO_SNAPSHOT_AGENTE.md`](../planos/PLANO_SNAPSHOT_AGENTE.md).
 > Convenções gerais: [`api-conventions.md`](../api-conventions.md). Tabelas:
 > [`data-model.md`](../data-model.md#snapshot-do-agente).
 

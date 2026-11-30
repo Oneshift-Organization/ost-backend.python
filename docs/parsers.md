@@ -69,7 +69,7 @@ antes de virar `BillingItem` persistido.
 ## Exports detalhados: o que é comum (CUR, BigQuery, Azure, OCI)
 
 Os quatro parsers de export detalhado seguem o mesmo desenho, e as regras de
-negócio estão em [`PLANO_CUR_BIGQUERY.md`](../PLANO_CUR_BIGQUERY.md):
+negócio estão em [`PLANO_CUR_BIGQUERY.md`](planos/PLANO_CUR_BIGQUERY.md):
 
 - **Natureza da linha** (`charge_kind`): `usage | commitment | tax | credit |
   refund | adjustment | other`

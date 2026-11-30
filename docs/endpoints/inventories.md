@@ -6,7 +6,7 @@ rede, a cobertura do billing e, no Terraform, as subredes, os grupos de
 segurança e o posicionamento das VMs.
 
 > Regras de negócio completas (RI1 a RI17), decisões e revisões por etapa:
-> [`PLANO_INVENTARIO_API.md`](../../PLANO_INVENTARIO_API.md). Convenções gerais:
+> [`PLANO_INVENTARIO_API.md`](../planos/PLANO_INVENTARIO_API.md). Convenções gerais:
 > [`api-conventions.md`](../api-conventions.md). Tabelas:
 > [`data-model.md`](../data-model.md#inventário).
 
