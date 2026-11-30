@@ -3,7 +3,7 @@
 This document outlines the alignment of the Cloud Intelligence Platform with the **FinOps Open Cost and Usage Specification (FOCUS)** and the architectural transition to the **Capacity Pool Model**.
 
 ## 1. The Core Problem: 1:1 Matching vs. Cloud Billing Reality
-Previous architectures assumed a 1:1 mapping between a billing CSV line and a Virtual Machine (e.g., one line = one `e2-standard-8`). 
+Previous architectures assumed a 1:1 mapping between a billing CSV line and a Virtual Machine (e.g., one line = one `e2-standard-8`).
 **Reality:** Cloud providers (especially GCP) bill components atomically. A VM generates separate lines for `Core`, `RAM`, `OS License`, etc., aggregated at the Project level.
 
 Attempting to match a "1 vCPU" component to a full AWS VM (vCPU + RAM) leads to mathematically flawed savings estimates.
@@ -60,7 +60,7 @@ The LLM no longer receives raw SKUs. It receives structured `WorkloadPool` objec
 ## 3b. Capacidade medida (exports detalhados)
 
 Com CUR, BigQuery, Azure ou OCI a capacidade deixa de ser estimada pelo nome
-do tipo ([`PLANO_CUR_BIGQUERY.md`](../PLANO_CUR_BIGQUERY.md), RN4/RN9):
+do tipo ([`PLANO_CUR_BIGQUERY.md`](planos/PLANO_CUR_BIGQUERY.md), RN4/RN9):
 
 - o parser declara a **unidade de capacidade** da linha em
   `attributes.capacity_unit`: `instance` (instância-hora: AWS, Azure), `vcpu`

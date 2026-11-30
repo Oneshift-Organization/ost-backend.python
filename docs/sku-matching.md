@@ -3,7 +3,7 @@
 > Complementa [`architecture.md`](architecture.md) e
 > [`capacity-pool-model.md`](capacity-pool-model.md). Descreve **como** billing
 > lines are matched to SKU metadata / service ontology so that the Capacity Pool
-> Model receives correctly classified input. 
+> Model receives correctly classified input.
 > Implementation is broken into independent work units (§6) for a future batch.
 
 ## 0. Context
@@ -120,7 +120,7 @@ pela natureza que o próprio provedor informa (`charge_kind = commitment`), com
 confiança `high`. Pela escada, `ComputeSP:3yrNoUpfront` casava `computesp:*`
 como `core`, e as horas do plano viravam vCPU. Linhas de imposto, crédito,
 reembolso e ajuste (`charge_kind` fora da base) nem chegam à escada. Ver
-[`PLANO_CUR_BIGQUERY.md`](../PLANO_CUR_BIGQUERY.md) (RN2).
+[`PLANO_CUR_BIGQUERY.md`](planos/PLANO_CUR_BIGQUERY.md) (RN2).
 
 O **descritor** vem de `billing_items.usage_type` quando o parser é de export
 detalhado (CUR `line_item_usage_type`, BigQuery `sku.description`); o caminho

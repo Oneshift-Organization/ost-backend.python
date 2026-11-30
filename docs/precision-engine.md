@@ -164,7 +164,7 @@ unidade fino (IOPS, engine, requests, tiers de egress).
 
 Confiança do resultado = **elo mais fraco** entre a taxa de origem e a de destino.
 
-**Rede por tipo, pela quantidade medida** ([`PLANO_PRECO_NAO_COMPUTE.md`](../PLANO_PRECO_NAO_COMPUTE.md)).
+**Rede por tipo, pela quantidade medida** ([`PLANO_PRECO_NAO_COMPUTE.md`](planos/PLANO_PRECO_NAO_COMPUTE.md)).
 O balde `network_egress` misturava egress, balanceador, NAT, IP público, VPN e
 tráfego entre zonas, e tudo saía pela taxa de egress. `domain/services/rede_por_uso.py`
 separa cada linha pelo uso (tabela por nuvem). Balanceador (hora e processamento),

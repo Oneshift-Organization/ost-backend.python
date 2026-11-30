@@ -170,7 +170,7 @@ nuvens com VM estão cobertas pelos payloads congelados.
   natural.
 - **Ainda aberto:** na OCI, o banco PostgreSQL ou MySQL sai como Autonomous Database (motor
   Oracle), com o aviso de troca de motor que já existia. *(Resolvido em 18/10: item 1 do
-  [`PROXIMAS_EXECUCOES`](PROXIMAS_EXECUCOES.md).)*
+  [`PROXIMAS_EXECUCOES`](../planos/PROXIMAS_EXECUCOES.md).)*
 - **Tela:** o backend aceita as três escolhas. Quem faz a aba Migração no front precisa mandar
   o corpo (2.2); não mexi no front, porque essa aba é do Luiz e está em construção.
 
@@ -216,7 +216,7 @@ Testes: suíte unitária e integração (213) verdes; CI do backend verde.
 
 Pedido: implementar a tela A (lista por nuvem que abre as opções), corrigir Application
 Gateway, Cosmos DB e AWS Config no DE-PARA. Análise de impacto antes do código em
-[`PLANO_EQUIVALENTES_E_TARIFAS.md`](PLANO_EQUIVALENTES_E_TARIFAS.md) §6 e §7.
+[`PLANO_EQUIVALENTES_E_TARIFAS.md`](../planos/PLANO_EQUIVALENTES_E_TARIFAS.md) §6 e §7.
 
 **O que mudou**
 - Backend (develop `cf1f251`, `08c07d9`, `ee7d60c`): o banco é cotado também em cada motor
@@ -266,7 +266,7 @@ mais caro, e a parte em alta disponibilidade vai pelo MySQL (3 réplicas na OCI)
 ## Parte 5 — Textos para o destino sem equivalente, curadoria e o motor do relatório da AWS
 
 Análise de impacto antes do código em
-[`PLANO_EQUIVALENTES_E_TARIFAS.md`](PLANO_EQUIVALENTES_E_TARIFAS.md) §8, §9 e §10.
+[`PLANO_EQUIVALENTES_E_TARIFAS.md`](../planos/PLANO_EQUIVALENTES_E_TARIFAS.md) §8, §9 e §10.
 
 **Textos no lugar de "Equivalente não mapeado"** (back `86cee5c`, `f43ce71`; front `87e0cf5`).
 `service-couplings` diz por que o destino não tem opção. Nas faturas do develop:

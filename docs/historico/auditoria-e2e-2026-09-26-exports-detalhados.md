@@ -1,6 +1,6 @@
 # Auditoria E2E — exports detalhados (26/09/2026)
 
-Etapa E10 do [`PLANO_CUR_BIGQUERY.md`](../PLANO_CUR_BIGQUERY.md). Os quatro mocks
+Etapa E10 do [`PLANO_CUR_BIGQUERY.md`](../planos/PLANO_CUR_BIGQUERY.md). Os quatro mocks
 passaram pela **API HTTP** de ponta a ponta: upload, ingestão, análise com o LLM
 configurado (Anthropic), geração de Terraform para as outras três nuvens e
 `terraform validate` feito pela própria API.

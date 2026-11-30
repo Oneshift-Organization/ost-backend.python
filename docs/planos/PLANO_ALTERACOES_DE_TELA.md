@@ -79,7 +79,7 @@ a linha troca para a análise nova, sem aparecer uma segunda linha.
 ## 3. Nome do billing no lugar do arquivo (M9) — ✅ 17/10
 
 **Backend:** `PUT /v1/billing-files/{job_id}/alias`; as listas e o status trazem
-`alias` e `nome_exibicao` ([`docs/endpoints/billing.md`](docs/endpoints/billing.md)).
+`alias` e `nome_exibicao` ([`docs/endpoints/billing.md`](../endpoints/billing.md)).
 
 **Front (feito, `5be3b28`):**
 - **"Renomear"** no menu de cada análise (lista e grade), com diálogo. O nome em

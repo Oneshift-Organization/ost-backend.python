@@ -3,7 +3,11 @@
 > Proposta do usuário (14/10/2026, `PLAN-ciclo-de-vida-dados-preco.md`), encaixada
 > na **fila de precisão** como **P3** ([`PLANO_AUTORIDADE_V3_E_PRECISAO.md`](PLANO_AUTORIDADE_V3_E_PRECISAO.md)
 > §3). Este documento guarda a proposta e diz como ela entra no que já existe,
-> o que muda em relação ao texto original e em que ordem. Nada implementado.
+> o que muda em relação ao texto original e em que ordem.
+>
+> **Estado (20/10/2026):** P3.0 a P3.2 construídos (estados, `ausente_desde`,
+> decaimento e rótulo na tela). P3.3 (fatura renovando preço) e P3.4 (quórum) estão
+> desenhados no §10 e **não construídos**.
 
 ## 1. A ideia, em uma frase
 

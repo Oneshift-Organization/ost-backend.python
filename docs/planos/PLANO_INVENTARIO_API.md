@@ -25,7 +25,7 @@ invariantes têm teste.
   técnico e da cobertura, podendo afetar a seleção por score entre cenários
   completos. As menções abaixo à neutralidade integral de `decision_support`
   descrevem a política v1 original; a regra atual está em
-  [`docs/decision-support.md`](docs/decision-support.md).
+  [`docs/decision-support.md`](../decision-support.md).
   O inventário também acrescenta estrutura, risco e fatos medidos para o
   Terraform. Cotar recurso a recurso a partir do inventário é outro plano.
 - A plataforma **não recebe, não guarda e não usa credencial de nuvem** nesta
@@ -230,7 +230,7 @@ do vocabulário é recusado com a posição do erro.
 
 ### O que isto fecha das lacunas da E10
 
-| lacuna da [auditoria E10](docs/auditoria-e2e-2026-09-26-exports-detalhados.md) | com o inventário |
+| lacuna da [auditoria E10](../historico/auditoria-e2e-2026-09-26-exports-detalhados.md) | com o inventário |
 |---|---|
 | Banco da Azure sem classe | **fecha**: `sku.name` e `sku.tier` do Flexible Server (RI15.6) |
 | OCI sem shape por instância | **fecha para o Terraform**: OCPU e memória por instância no posicionamento; a capacidade do pool continua a do billing (neutralidade) |
@@ -1391,8 +1391,8 @@ vem depois.
 - **Entregue:** `scripts/e2e_inventario.py` (billing, inventário, análise com
   `inventory_id` e Terraform para os outros três destinos, pela API HTTP, com as
   checagens de coerência e código de saída), o relatório
-  [`docs/auditoria-e2e-2026-09-27-inventario.md`](docs/auditoria-e2e-2026-09-27-inventario.md),
-  o catálogo [`docs/endpoints/inventories.md`](docs/endpoints/inventories.md)
+  [`docs/auditoria-e2e-2026-09-27-inventario.md`](../historico/auditoria-e2e-2026-09-27-inventario.md),
+  o catálogo [`docs/endpoints/inventories.md`](../endpoints/inventories.md)
   (com os comandos de export de cada nuvem), as tabelas no `data-model.md`, a
   seção de inventário no `dev-setup.md`, os índices (`docs/README.md`,
   `CLAUDE.md`) e a flag no `.env.example`, que não estava lá.
